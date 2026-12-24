@@ -18,7 +18,8 @@ I focus on keeping Linux systems reliable in production and automating the work 
 
 ## Featured projects
 
-- **[DevOps](https://github.com/ShehrozSamar/DevOps)** — DevOps and Linux reference material covering core tools and workflows
+- **[cicd-docker-aws-pipeline](https://github.com/ShehrozSamar/cicd-docker-aws-pipeline)** — CI/CD with GitHub Actions, Docker, GHCR and AWS ECR
+-    **[DevOps](https://github.com/ShehrozSamar/DevOps)** — DevOps and Linux reference material covering core tools and workflows
 - **[terraform-test-project](https://github.com/ShehrozSamar/terraform-test-project)** — Terraform practice project for infrastructure as code on AWS
 - **[Python-Automation](https://github.com/ShehrozSamar/Python-Automation)** — Python scripts for automating operational and system tasks
 - **[Jenkins](https://github.com/ShehrozSamar/Jenkins)** — Jenkins CI/CD pipeline practice and configuration
