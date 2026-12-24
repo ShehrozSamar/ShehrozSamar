@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Shehroz Samar 👋
 
-<!--
-**ShehrozSamar/ShehrozSamar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux System Administrator based in Saudi Arabia, working with AWS, DevOps and Kubernetes.**
 
-Here are some ideas to get you started:
+I focus on keeping Linux systems reliable in production and automating the work around them — from cloud infrastructure and containers to CI/CD pipelines and Python scripts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- 🐧 **Linux administration** — production troubleshooting, services, permissions, storage and performance basics
+- ☁️ **AWS cloud infrastructure** — provisioning and operating cloud resources
+- ☸️ **Kubernetes & Docker** — containerized workloads and deployments
+- 🏗️ **Terraform & CI/CD automation** — infrastructure as code and delivery pipelines with Jenkins, CircleCI and GitHub Actions
+- 🐍 **Python automation** — scripts for day-to-day operational tasks
+
+## Tech stack
+
+`Linux` · `AWS` · `Kubernetes` · `Docker` · `Terraform` · `Jenkins` · `CircleCI` · `GitHub Actions` · `Python` · `Bash` · `Nginx` · `Git`
+
+## Featured projects
+
+- **[DevOps](https://github.com/ShehrozSamar/DevOps)** — DevOps and Linux reference material covering core tools and workflows
+- **[terraform-test-project](https://github.com/ShehrozSamar/terraform-test-project)** — Terraform practice project for infrastructure as code on AWS
+- **[Python-Automation](https://github.com/ShehrozSamar/Python-Automation)** — Python scripts for automating operational and system tasks
+- **[Jenkins](https://github.com/ShehrozSamar/Jenkins)** — Jenkins CI/CD pipeline practice and configuration
+- **[CircleCI](https://github.com/ShehrozSamar/CircleCI)** — CircleCI pipeline configuration and practice
+- **[ShehrozSamar.github.io](https://github.com/ShehrozSamar/ShehrozSamar.github.io)** — my portfolio website, live at [shehrozsamar.github.io](https://shehrozsamar.github.io/)
+
+## Currently
+
+Building in public and sharing practical DevOps and Linux troubleshooting notes. Open to new opportunities in DevOps/cloud roles, and happy to connect with DevOps and cloud professionals.
+
+## Connect
+
+- 💼 LinkedIn: [Shehroz Samar](https://www.linkedin.com/in/shehroz-samar-%F0%9F%87%B8%F0%9F%87%A6-a471502a4/)
+- 🌐 Portfolio: [shehrozsamar.github.io](https://shehrozsamar.github.io/)
+- 🐙 GitHub: [github.com/ShehrozSamar](https://github.com/ShehrozSamar)
