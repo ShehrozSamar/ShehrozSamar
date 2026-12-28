@@ -22,7 +22,7 @@ I focus on keeping Linux systems reliable in production and automating the work 
 -    **[DevOps](https://github.com/ShehrozSamar/DevOps)** — DevOps and Linux reference material covering core tools and workflows
 - **[terraform-test-project](https://github.com/ShehrozSamar/terraform-test-project)** — Terraform practice project for infrastructure as code on AWS
 - **[Python-Automation](https://github.com/ShehrozSamar/Python-Automation)** — Python scripts for automating operational and system tasks
-- **[Jenkins](https://github.com/ShehrozSamar/Jenkins)** — Jenkins CI/CD pipeline practice and configuration
+- **[aws-security-cost-checker](https://github.com/ShehrozSamar/aws-security-cost-checker)** — read-only Python tool that scans an AWS account for security risks and wasted spend, with demo mode and a CI gate
 - **[CircleCI](https://github.com/ShehrozSamar/CircleCI)** — CircleCI pipeline configuration and practice
 - **[ShehrozSamar.github.io](https://github.com/ShehrozSamar/ShehrozSamar.github.io)** — my portfolio website, live at [shehrozsamar.github.io](https://shehrozsamar.github.io/)
 
